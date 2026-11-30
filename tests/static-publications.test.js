@@ -10,12 +10,12 @@ import {renderDocument} from '../development/blocks/render.js';
 
 test('las exposiciones curadas conservan orden, no duplican IDs y se abren sin consulta remota',()=>{
  const rows=combinePublications([{exhibition_id:'karnak'}]);
- assert.deepEqual(rows.map(r=>r.exhibition_id),['karnak','teyuna','mesopotamia-ur','san-juan-letran','qorikancha','atenas-partenon','casa-batllo','capitolio-nacional']);
- assert.deepEqual(rows.map((_,i)=>String(places.length+i+1).padStart(2,'0')),['02','03','04','05','06','07','08','09']);
+ assert.deepEqual(rows.map(r=>r.exhibition_id),['karnak','teyuna','mesopotamia-ur','san-juan-letran','qorikancha','atenas-partenon','casa-batllo','capitolio-nacional','edificio-braulio-londono']);
+ assert.deepEqual(rows.map((_,i)=>String(places.length+i+1).padStart(2,'0')),['02','03','04','05','06','07','08','09','10']);
  assert.equal(findStaticPublication('teyuna').author,'Alejandro Velez Escobar, Tomás Alejandro Rubio y Santiago Hernández');
  assert.equal(findStaticPublication('mesopotamia-ur').author,'Jean Carlos Fuentes Urbano, Salomé Echeverri García y Juan José Varón Llano');
  assert.equal(findStaticPublication('unknown'),undefined);
- assert.equal(combinePublications([]).length,8);
+ assert.equal(combinePublications([]).length,9);
 });
 test('documentos válidos, portadas distintas, recursos presentes y cronologías filtrables',()=>{
  const dom=new JSDOM('<main></main>',{url:'https://example.org'});globalThis.document=dom.window.document;
@@ -24,7 +24,7 @@ test('documentos válidos, portadas distintas, recursos presentes y cronologías
   const hero=row.document.blocks[0];assert.notEqual(hero.cover.src,hero.secondCover.src);
   const root=document.querySelector('main');renderDocument(row.document,root);
   for(const img of root.querySelectorAll('img'))assert.ok(fs.existsSync(new URL('../dist'+img.getAttribute('src'),import.meta.url)));
-  const timeline=row.document.blocks.find(b=>b.type==='timeline');if (!timeline) { assert.ok(['casa-batllo','capitolio-nacional'].includes(row.exhibition_id)); continue; } assert.ok(timeline.events.length>=10);
+  const timeline=row.document.blocks.find(b=>b.type==='timeline');if (!timeline) { assert.ok(['casa-batllo','capitolio-nacional','edificio-braulio-londono'].includes(row.exhibition_id)); continue; } assert.ok(timeline.events.length>=10);
   assert.equal(root.querySelectorAll('.timeline-event').length,timeline.events.length);
   const filter=[...root.querySelectorAll('.timeline-filters button')].find(b=>b.textContent==='Arquitectura');filter.click();
   assert.equal(root.querySelectorAll('.timeline-event:not([hidden])').length,timeline.events.filter(e=>e.tags.includes('Arquitectura')).length);
@@ -193,4 +193,13 @@ test('San Juan de Letrán: puntos del análisis contextual y láminas del PDF de
  assert.deepEqual(validateDocument(row.document),[]);
  assert.deepEqual(Object.keys(row.analysisPanels),['C','F']);
  for(const file of Object.values(row.analysisPanels).flat())assert.ok(fs.existsSync(new URL('../dist'+file.src,import.meta.url)));
+});
+
+test('Edificio Braulio Londoño: láminas por categoría y tres crónicas', ()=>{
+ const row=findStaticPublication('edificio-braulio-londono');
+ assert.equal(row.author,'Melanie Carvajal, Juan Felipe Noreña y Sebastián Osorio');
+ assert.deepEqual(Object.keys(row.analysisPanels),['C','F','S','U','T']);
+ assert.equal(row.chronicleFiles.length,3);
+ assert.deepEqual(validateDocument(row.document),[]);
+ for(const file of [...Object.values(row.analysisPanels).flat(),...row.chronicleFiles])assert.ok(fs.existsSync(new URL('../dist'+file.src,import.meta.url)));
 });

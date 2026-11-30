@@ -1,0 +1,264 @@
+{
+  "exhibition_id": "edificio-braulio-londono",
+  "revision_id": "edificio-braulio-londono-static-v1",
+  "author": "Melanie Carvajal, Juan Felipe Noreña y Sebastián Osorio",
+  "description": "El Edificio Braulio Londoño está en la esquina de la calle 19 con carrera 8, frente a la Plaza de Bolívar de Pereira. Lo diseñó el arquitecto Jorge Arango Uribe en 1940 y se construyó entre 1948 y 1953: seis pisos y 2.683 m², con comercio en la planta baja y oficinas en los pisos 2 a 6.\n\nEl trabajo lo lee como un edificio moderno de esquina ochavada, con fachada en piedra muñeca (bogotana) y estructura de pórticos de concreto reforzado. Una placa en la fachada recuerda que en este lugar se celebró la misa de fundación de Pereira, en 1863. Por eso el grupo lo entiende a la vez como memoria fundacional de la ciudad y como símbolo de su modernidad.",
+  "categories": [
+    "Arquitectura",
+    "Patrimonio"
+  ],
+  "analysisPanels": {
+    "C": [
+      {
+        "src": "/assets/braulio-londono/c-01-historico.webp",
+        "alt": "Edificio Braulio Londoño · Línea de tiempo: fundación de Pereira, diseño de Jorge Arango Uribe (1940), construcción (1948–1953) y el edificio hoy · lámina del trabajo final, p. 3",
+        "title": "1. Histórico: línea de tiempo"
+      },
+      {
+        "src": "/assets/braulio-londono/c-02-ecologico.webp",
+        "alt": "Edificio Braulio Londoño · Ventilación predominante y asoleación sobre la manzana · lámina del trabajo final, p. 3",
+        "title": "2. Ecológico-ambiental"
+      },
+      {
+        "src": "/assets/braulio-londono/c-03-sociodemografico.webp",
+        "alt": "Edificio Braulio Londoño · Principales flujos urbanos, flujo peatonal intenso y uso mixto · lámina del trabajo final, p. 3",
+        "title": "3. Sociodemográfico"
+      },
+      {
+        "src": "/assets/braulio-londono/c-04-antropologico.webp",
+        "alt": "Edificio Braulio Londoño · Plaza de Bolívar con la Catedral Nuestra Señora de la Pobreza, la Alcaldía, la calle de tubo y el centro comercial Bolívar Plaza · lámina del trabajo final, p. 4",
+        "title": "4. Antropológico-cultural"
+      },
+      {
+        "src": "/assets/braulio-londono/c-05-juridico.webp",
+        "alt": "Edificio Braulio Londoño · Risaralda y Pereira con la Alcaldía, la Gobernación de Risaralda y la Notaría Quinta en torno a la Plaza de Bolívar · lámina del trabajo final, p. 4",
+        "title": "5. Jurídico-político"
+      },
+      {
+        "src": "/assets/braulio-londono/c-06-economico.webp",
+        "alt": "Edificio Braulio Londoño · Usos del entorno: uso mixto, oficinas, comercio, restaurantes, transporte y hotelería · lámina del trabajo final, p. 5",
+        "title": "6. Económico-productivo"
+      }
+    ],
+    "F": [
+      {
+        "src": "/assets/braulio-londono/f-07-paramentacion.webp",
+        "alt": "Edificio Braulio Londoño · Fachada sobre la calle 19 y la carrera 8 con la línea de paramento · lámina del trabajo final, p. 6",
+        "title": "7. Paramentación"
+      },
+      {
+        "src": "/assets/braulio-londono/f-08-tipologia.webp",
+        "alt": "Edificio Braulio Londoño · Axonometría de la manzana: equipamiento en altura de uso comercial y de oficinas · lámina del trabajo final, p. 6",
+        "title": "8. Tipología"
+      },
+      {
+        "src": "/assets/braulio-londono/f-09-nolli.webp",
+        "alt": "Edificio Braulio Londoño · Plano de Nolli y de llenos alrededor de la Plaza de Bolívar · lámina del trabajo final, p. 6",
+        "title": "9. Plano de Nolli y 10. plano de llenos"
+      },
+      {
+        "src": "/assets/braulio-londono/f-11-vacios.webp",
+        "alt": "Edificio Braulio Londoño · Plano de vacíos y construido · lámina del trabajo final, p. 6",
+        "title": "11. Plano de vacíos"
+      },
+      {
+        "src": "/assets/braulio-londono/f-12-traza.webp",
+        "alt": "Edificio Braulio Londoño · Traza con circulación peatonal y vehicular alrededor de la Plaza de Bolívar · lámina del trabajo final, p. 6",
+        "title": "12. Traza"
+      },
+      {
+        "src": "/assets/braulio-londono/f-13-trama.webp",
+        "alt": "Edificio Braulio Londoño · Trama de manzanas en retícula alrededor de la plaza · lámina del trabajo final, p. 6",
+        "title": "13. Trama"
+      },
+      {
+        "src": "/assets/braulio-londono/f-14-tejido.webp",
+        "alt": "Edificio Braulio Londoño · Tejido denso, tejido abierto y el edificio · lámina del trabajo final, p. 7",
+        "title": "14. Tejido"
+      },
+      {
+        "src": "/assets/braulio-londono/f-15-borde.webp",
+        "alt": "Edificio Braulio Londoño · Borde entre la Plaza de Bolívar y el entorno urbano · lámina del trabajo final, p. 7",
+        "title": "15. Borde"
+      },
+      {
+        "src": "/assets/braulio-londono/f-16-limite.webp",
+        "alt": "Edificio Braulio Londoño · Límite físico del lote y límite simbólico sobre la calle 19 y la carrera 8 · lámina del trabajo final, p. 7",
+        "title": "16. Límite"
+      },
+      {
+        "src": "/assets/braulio-londono/f-17-tipo-edificatorio.webp",
+        "alt": "Edificio Braulio Londoño · Tipo edificatorio en esquina · lámina del trabajo final, p. 9",
+        "title": "17. Tipo edificatorio"
+      },
+      {
+        "src": "/assets/braulio-londono/f-18-elementos.webp",
+        "alt": "Edificio Braulio Londoño · Axonometría explotada: base, niveles y cubierta · lámina del trabajo final, p. 9",
+        "title": "18. Elementos o partes"
+      },
+      {
+        "src": "/assets/braulio-londono/f-19-relaciones-formales.webp",
+        "alt": "Edificio Braulio Londoño · Volumen base, adición de niveles, sustracción (ochava) y resultado · lámina del trabajo final, p. 9",
+        "title": "19. Relaciones formales"
+      },
+      {
+        "src": "/assets/braulio-londono/f-20-aula.webp",
+        "alt": "Edificio Braulio Londoño · Planta del espacio principal · lámina del trabajo final, p. 9",
+        "title": "20. Aula"
+      },
+      {
+        "src": "/assets/braulio-londono/f-21-portico.webp",
+        "alt": "Edificio Braulio Londoño · Pórtico · lámina del trabajo final, p. 10",
+        "title": "21. Pórtico"
+      },
+      {
+        "src": "/assets/braulio-londono/f-22-recinto.webp",
+        "alt": "Edificio Braulio Londoño · Recinto · lámina del trabajo final, p. 10",
+        "title": "22. Recinto"
+      },
+      {
+        "src": "/assets/braulio-londono/f-23-aproximacion.webp",
+        "alt": "Edificio Braulio Londoño · Recorridos de aproximación a la esquina · lámina del trabajo final, p. 10",
+        "title": "23. Aproximación al edificio"
+      },
+      {
+        "src": "/assets/braulio-londono/f-24-masa.webp",
+        "alt": "Edificio Braulio Londoño · Masa del volumen con la esquina ochavada · lámina del trabajo final, p. 10",
+        "title": "24. Masa"
+      },
+      {
+        "src": "/assets/braulio-londono/f-25-repetitivos.webp",
+        "alt": "Edificio Braulio Londoño · Módulos de ventana que se repiten · lámina del trabajo final, p. 11",
+        "title": "25. Espacios repetitivos"
+      },
+      {
+        "src": "/assets/braulio-londono/f-27-simetria.webp",
+        "alt": "Edificio Braulio Londoño · Simetría de las dos fachadas a partir de la esquina · lámina del trabajo final, p. 11",
+        "title": "27. Simetría (equilibrio)"
+      },
+      {
+        "src": "/assets/braulio-londono/f-28-jerarquia.webp",
+        "alt": "Edificio Braulio Londoño · La esquina curva como elemento dominante · lámina del trabajo final, p. 11",
+        "title": "28. Jerarquía"
+      }
+    ],
+    "S": [
+      {
+        "src": "/assets/braulio-londono/s-30-nocion.webp",
+        "alt": "Edificio Braulio Londoño · Memoria fundacional, modernidad, comercio y oficinas · lámina del trabajo final, p. 12",
+        "title": "30. Noción"
+      },
+      {
+        "src": "/assets/braulio-londono/s-31-caracterizacion.webp",
+        "alt": "Edificio Braulio Londoño · Seis pisos, piedra bogotana, ritmo de vanos, esquina ochavada y zócalo comercial · lámina del trabajo final, p. 12",
+        "title": "31. Caracterización"
+      },
+      {
+        "src": "/assets/braulio-londono/s-32-ejemplificacion.webp",
+        "alt": "Edificio Braulio Londoño · El edificio junto a dos referentes en altura · lámina del trabajo final, p. 12",
+        "title": "32. Ejemplificación"
+      },
+      {
+        "src": "/assets/braulio-londono/s-33-categorizacion.webp",
+        "alt": "Edificio Braulio Londoño · Institucional, memoria, comercio y patrimonio · lámina del trabajo final, p. 12",
+        "title": "33. Categorización"
+      },
+      {
+        "src": "/assets/braulio-londono/s-34-subdivision.webp",
+        "alt": "Edificio Braulio Londoño · Azotea, niveles de oficinas y comercio · lámina del trabajo final, p. 13",
+        "title": "34. Subdivisión"
+      },
+      {
+        "src": "/assets/braulio-londono/s-35-vinculacion.webp",
+        "alt": "Edificio Braulio Londoño · Catedral, plaza y edificio · lámina del trabajo final, p. 13",
+        "title": "35. Vinculación"
+      },
+      {
+        "src": "/assets/braulio-londono/s-36-diferenciacion.webp",
+        "alt": "Edificio Braulio Londoño · Cuadro comparativo con un referente moderno genérico · lámina del trabajo final, p. 13",
+        "title": "36. Diferenciación"
+      }
+    ],
+    "U": [
+      {
+        "src": "/assets/braulio-londono/u-37-funcion.webp",
+        "alt": "Edificio Braulio Londoño · Planta baja con locales comerciales y núcleo de circulación · lámina del trabajo final, p. 15",
+        "title": "37. Función"
+      },
+      {
+        "src": "/assets/braulio-londono/u-38-actividad.webp",
+        "alt": "Edificio Braulio Londoño · Axonometría: planta baja comercial, pisos 2 a 6 de oficinas y núcleo de circulación · lámina del trabajo final, p. 15",
+        "title": "38. Actividad"
+      },
+      {
+        "src": "/assets/braulio-londono/u-39-usuario.webp",
+        "alt": "Edificio Braulio Londoño · Trabajadores, ciudadanos, comerciantes, estudiantes, turistas y público en general · lámina del trabajo final, p. 15",
+        "title": "39. Usuario"
+      }
+    ],
+    "T": [
+      {
+        "src": "/assets/braulio-londono/t-40-materialidad.webp",
+        "alt": "Edificio Braulio Londoño · Piedra muñeca, piedra, piso verde esmeralda, vidrio y metal · lámina del trabajo final, p. 17",
+        "title": "40. Materialidad"
+      },
+      {
+        "src": "/assets/braulio-londono/t-41-soporte.webp",
+        "alt": "Edificio Braulio Londoño · Pórticos de concreto reforzado y recorrido de cargas · lámina del trabajo final, p. 17",
+        "title": "41. Sistemas de soporte"
+      },
+      {
+        "src": "/assets/braulio-londono/t-42-detalle.webp",
+        "alt": "Edificio Braulio Londoño · Ochavo esquinero, vanos, entrepiso y antepecho · lámina del trabajo final, p. 17",
+        "title": "42. Detalles constructivos"
+      }
+    ]
+  },
+  "chronicleFiles": [
+    {
+      "src": "/assets/braulio-londono/cronica-melanie.pdf",
+      "name": "El día en que la tierra despertó · Melanie Carvajal"
+    },
+    {
+      "src": "/assets/braulio-londono/cronica-juan-felipe.pdf",
+      "name": "La ciudad que aprendió a resistir · Juan Felipe Noreña"
+    },
+    {
+      "src": "/assets/braulio-londono/cronica-sebastian.pdf",
+      "name": "7:34 de la mañana · Sebastián Osorio"
+    }
+  ],
+  "document": {
+    "schemaVersion": 1,
+    "title": "Edificio Braulio Londoño",
+    "location": {
+      "lat": 4.8141,
+      "lon": -75.6951,
+      "label": "Pereira, Colombia",
+      "provider": "manual"
+    },
+    "analysis": {},
+    "blocks": [
+      {
+        "id": "portada",
+        "type": "hero",
+        "layout": "reading",
+        "title": "Memoria fundacional y modernidad frente a la Plaza de Bolívar",
+        "eyebrow": "PEREIRA / MODERNO",
+        "description": "El Edificio Braulio Londoño está en la esquina de la calle 19 con carrera 8, frente a la Plaza de Bolívar de Pereira. Lo diseñó el arquitecto Jorge Arango Uribe en 1940 y se construyó entre 1948 y 1953: seis pisos y 2.683 m², con comercio en la planta baja y oficinas en los pisos 2 a 6.\n\nEl trabajo lo lee como un edificio moderno de esquina ochavada, con fachada en piedra muñeca (bogotana) y estructura de pórticos de concreto reforzado. Una placa en la fachada recuerda que en este lugar se celebró la misa de fundación de Pereira, en 1863. Por eso el grupo lo entiende a la vez como memoria fundacional de la ciudad y como símbolo de su modernidad.",
+        "cover": {
+          "src": "/assets/braulio-londono/s-31-caracterizacion.webp",
+          "title": "Caracterización",
+          "caption": "Edificio Braulio Londoño · dibujo del grupo (lámina 31 del trabajo final)",
+          "alt": "Dibujo a color del Edificio Braulio Londoño: seis pisos de piedra, ventanas en retícula y esquina ochavada."
+        },
+        "secondCover": {
+          "src": "/assets/braulio-londono/u-38-actividad.webp",
+          "title": "Usos por piso",
+          "caption": "Edificio Braulio Londoño · axonometría de actividades (lámina 38 del trabajo final)",
+          "alt": "Axonometría del edificio en la esquina de la calle 19 con carrera 8: comercio en la planta baja y oficinas en los pisos superiores."
+        }
+      }
+    ]
+  }
+}

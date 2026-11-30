@@ -8,12 +8,14 @@ import letran from '../fixtures/letran-publication.json' with {type:'json'};
 
 import qorikancha from '../fixtures/qorikancha-publication.json' with {type:'json'};
 import capitolio from '../fixtures/capitolio-publication.json' with {type:'json'};
+
+import braulio from '../fixtures/edificio-braulio-londono-publication.json' with {type:'json'};
 import secesion from '../fixtures/secesion-supplement.json' with {type:'json'};
 import redHouse from '../fixtures/red-house-supplement.json' with {type:'json'};
 import {formatTitle} from '../blocks/title-format.js';
 
 // Curated publications ship with the site and do not enter the submission queue.
-export const staticPublications = [karnak, {...teyuna, mapOffset:[18,-52]}, {...ur, mapOffset:[24,-20]}, {...letran, mapOffset:[28,28]}, {...qorikancha, mapOffset:[-115,-35]}, {...atenas, mapOffset:[-115,28]}, batllo, {...capitolio, mapOffset:[-40,40]}];
+export const staticPublications = [karnak, {...teyuna, mapOffset:[18,-52]}, {...ur, mapOffset:[24,-20]}, {...letran, mapOffset:[28,28]}, {...qorikancha, mapOffset:[-115,-35]}, {...atenas, mapOffset:[-115,28]}, batllo, {...capitolio, mapOffset:[-40,40]}, {...braulio, mapOffset:[40,-40]}];
 // Chronicles for the original map chapters, keyed by section id.
 export const originalChronicles = {
   bizantino: [
